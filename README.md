@@ -61,15 +61,6 @@ const kutay = {
 | 🪦 | **[mezarbot](https://github.com/kutyfuty/mezarbot)** | Self-hosted Discord bot: stutter-free music, private voice rooms, moderation, voice stats, AI (TR/EN) | `Python` `Docker` |
 | 🎵 | **[discord-music-bot](https://github.com/kutyfuty/discord-music-bot)** | Music-only Discord bot: YouTube, Spotify, SoundCloud, live lyrics, two voice channels at once | `Python` `FFmpeg` |
 
-## 🧰 Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,js,ts,rust,java,html,css&perline=7" alt="Languages"><br><br>
-<img src="https://skillicons.dev/icons?i=svelte,vue,tauri,flask,qt,sqlite,nodejs&perline=7" alt="Frameworks"><br><br>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,git,github&perline=7" alt="Infrastructure">
-
-</div>
 
 ## 📊 GitHub activity
 
